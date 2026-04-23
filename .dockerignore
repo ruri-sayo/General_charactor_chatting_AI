@@ -1,0 +1,12 @@
+venv/
+**/venv/
+**/__pycache__/
+*.pyc
+.git/
+data/
+document/
+old_version/
+mio/
+manual_hub/
+sasaki/
+shiina/

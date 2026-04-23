@@ -1,0 +1,17 @@
+services:
+  companion:
+    build: .
+    container_name: discord-ai-companion
+    restart: unless-stopped
+    env_file: .env
+    volumes:
+      - ./Character.md:/app/Character.md:ro
+      - ./data:/app/data
+    environment:
+      - PYTHONUNBUFFERED=1
+      - TZ=Asia/Tokyo
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
